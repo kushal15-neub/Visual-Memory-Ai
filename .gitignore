@@ -1,0 +1,28 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# VS Code settings
+.vscode/
+
+# Uploaded videos
+data/uploads/
+data/raw_videos/*.mp4
+data/raw_videos/*.avi
+data/raw_videos/*.mov
+data/raw_videos/*.mkv
+
+# Generated outputs
+outputs/chroma_db/
+outputs/object_crops/
+outputs/uploads/
+
+# Model cache and logs
+*.log
+.DS_Store

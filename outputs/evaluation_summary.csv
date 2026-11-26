@@ -1,0 +1,3 @@
+video_id,total_detections,unique_tracks,detected_categories,total_memories,memory_categories,video_duration_seconds,categories_match,missing_from_memory,memory_without_detection
+room_01,184,3,2,12,2,5.223,True,,
+room_02,421,15,5,31,5,4.959,True,,

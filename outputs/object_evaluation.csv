@@ -1,0 +1,8 @@
+video_id,object,detection_count,memory_count
+room_01,book,28,5
+room_01,laptop,156,7
+room_02,book,62,9
+room_02,cell phone,116,10
+room_02,laptop,183,6
+room_02,mouse,58,4
+room_02,suitcase,2,2

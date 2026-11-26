@@ -1,0 +1,41 @@
+test_name,question,retrieved_memories,llm_path_used,answer_generated,generated_answer
+Laptop event sequence interpretation,What can you infer from the sequence of laptop events in room_01?,7,True,True,"- Briefly answer the user's question: The sequence of laptop events in room_01 suggests that the laptop moved from the middle center zone to the top center zone, then to the top right zone, and finally to the middle right zone.
+
+- List all relevant retrieved events in chronological order:
+  1. room_01_event_0: first_seen. Location zone: middle_center. Timestamp: 0.000 seconds.
+  2. room_01_event_1: position_change_observed. Location zone: top_center. Timestamp: 2.898 seconds.
+  3. room_01_event_2: position_change_observed. Location zone: top_right. Timestamp: 3.167 seconds.
+  4. room_01_event_3: position_change_observed. Location zone: middle_right. Timestamp: 3.201 seconds.
+  5. room_01_event_8: position_change_observed. Location zone: middle_center. Timestamp: 5.088 seconds.
+  6. room_01_event_9: position_change_observed. Location zone: middle_right. Timestamp: 5.189 seconds.
+  7. room_01_event_10: last_seen. Location zone: middle_right. Timestamp: 5.223 seconds.
+
+- Mention the final recorded event and location, if available: The laptop was last seen in the middle right zone.
+
+- Conclusion: The recorded observations do not provide conclusive evidence of the laptop being physically moved or manipulated. The sequence of events only indicates changes in the laptop's position within the room."
+Physical action evidence analysis,Do the recorded room_01 laptop events prove that the laptop was physically picked up? Explain what the observations establish and what remains uncertain.,7,True,True,"- The recorded room_01 laptop events do not prove that the laptop was physically picked up.
+
+- Relevant retrieved events in chronological order:
+  - room_01_event_0: first_seen. Location zone: middle_center. Timestamp: 0.000 seconds.
+  - room_01_event_1: position_change_observed. Location zone: top_center. Timestamp: 2.898 seconds.
+  - room_01_event_2: position_change_observed. Location zone: top_right. Timestamp: 3.167 seconds.
+  - room_01_event_3: position_change_observed. Location zone: middle_right. Timestamp: 3.201 seconds.
+  - room_01_event_8: position_change_observed. Location zone: middle_center. Timestamp: 5.088 seconds.
+  - room_01_event_9: position_change_observed. Location zone: middle_right. Timestamp: 5.189 seconds.
+  - room_01_event_10: last_seen. Location zone: middle_right. Timestamp: 5.223 seconds.
+
+- The recorded observations establish that the laptop's position changed multiple times within the room, but do not provide evidence of physical movement or picking up.
+
+- The uncertainty remains that the laptop's position changes could be due to other factors, such as camera movement or the laptop being placed or moved by an unseen entity."
+Mouse temporal event interpretation,What does the sequence of mouse observations in room_02 show over time?,4,True,True,"- The sequence of mouse observations in room_02 shows that the mouse was first seen in the top_center zone at 0.641 seconds and last seen in the same zone at 4.925 seconds.
+
+Relevant retrieved events in chronological order:
+
+- Memory 1: room_02_event_4 (0.641 seconds, top_center)
+- Memory 2: room_02_event_5 (0.742 seconds, top_center)
+- Memory 3: room_02_event_24 (2.901 seconds, top_center)
+- Memory 4: room_02_event_28 (4.925 seconds, top_center)
+
+The mouse was not observed to move between zones or leave the room.
+
+Conclusion: The recorded observations are based on the retrieved video memories and do not imply any actions or movements beyond what is explicitly recorded."

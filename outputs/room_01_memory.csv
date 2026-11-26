@@ -1,0 +1,13 @@
+video_id,track_id,object,timestamp,timestamp_seconds,event,zone,details
+room_01,1,laptop,00:00:00.000,0.0,first_seen,middle_center,First observation of this class for this track in this video
+room_01,1,laptop,00:00:02.898,2.898,position_change_observed,top_center,Image-center displacement=11.2px; previous_zone=middle_center
+room_01,1,laptop,00:00:03.167,3.167,position_change_observed,top_right,Image-center displacement=8.4px; previous_zone=top_center
+room_01,1,laptop,00:00:03.201,3.201,position_change_observed,middle_right,Image-center displacement=10.7px; previous_zone=top_right
+room_01,11,book,00:00:03.538,3.538,first_seen,middle_center,First observation of this class for this track in this video
+room_01,12,book,00:00:03.606,3.606,first_seen,middle_left,First observation of this class for this track in this video
+room_01,11,book,00:00:04.111,4.111,position_change_observed,middle_center,Image-center displacement=94.6px; previous_zone=middle_center
+room_01,11,book,00:00:05.055,5.055,last_seen,middle_center,Last observation of this class for this track in this video
+room_01,1,laptop,00:00:05.088,5.088,position_change_observed,middle_center,Image-center displacement=0.9px; previous_zone=middle_right
+room_01,1,laptop,00:00:05.189,5.189,position_change_observed,middle_right,Image-center displacement=0.7px; previous_zone=middle_center
+room_01,1,laptop,00:00:05.223,5.223,last_seen,middle_right,Last observation of this class for this track in this video
+room_01,12,book,00:00:05.223,5.223,last_seen,middle_left,Last observation of this class for this track in this video

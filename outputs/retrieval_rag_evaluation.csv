@@ -1,0 +1,7 @@
+test_name,question,expected_memories,retrieved_memories,true_positive,false_positive,false_negative,precision,recall,f1_score,answer_passed,generated_answer
+Room 01 object retrieval,Which objects were detected in room_01?,12,12,12,0,0,1.0,1.0,1.0,True,"The unique object categories recorded in room_01 are: book, laptop."
+Room 02 object retrieval,Which objects were detected in room_02?,31,31,31,0,0,1.0,1.0,1.0,True,"The unique object categories recorded in room_02 are: book, cell phone, laptop, mouse, suitcase."
+Mouse location retrieval,Where was the mouse in room_02?,4,4,4,0,0,1.0,1.0,1.0,True,The mouse was recorded at these image zones and times: room_02: top_center at 0.641 seconds; room_02: top_center at 0.742 seconds; room_02: top_center at 2.901 seconds; room_02: top_center at 4.925 seconds.
+Suitcase first-seen retrieval,When was the suitcase first detected in room_02?,2,2,2,0,0,1.0,1.0,1.0,True,"The suitcase was first seen at: room_02: 4.722 seconds, image zone middle_center."
+Common objects across rooms,Which objects were detected in both rooms?,43,43,43,0,0,1.0,1.0,1.0,True,"The objects detected in both room_01 and room_02 are: book, laptop."
+Undetected object handling,Was a television detected in room_01?,12,12,12,0,0,1.0,1.0,1.0,True,No television detection record was found in the stored memories for room_01.
