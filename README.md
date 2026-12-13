@@ -451,8 +451,7 @@ The project has previously been tested in a Windows environment using Python 3.1
 Download or clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-```
+git clone https://github.com/kushal15-neub/Visual-Memory-Ai.git```
 
 Alternatively, extract the provided ZIP file.
 
